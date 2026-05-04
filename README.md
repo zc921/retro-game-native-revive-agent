@@ -160,8 +160,13 @@ etro-game-native-revive-agent/
 
 ```bash
 # 克隆仓库
+<<<<<<< HEAD
 git clone https://github.com/zc921/retro-game-native-revive-agent.git
 cd retro-game-native-revive-agent
+=======
+git clone https://github.com/your-username/etro-game-native-revive-agent.git
+cd etro-game-native-revive-agent
+>>>>>>> e9d45b94fa73ff4dd1047b7ebb4f5b73352465fb
 
 # 安装依赖
 pip install -r requirements.txt
@@ -272,8 +277,13 @@ python -m etro_agent --project ./my_game --mod "新增第5关，敌人数量翻�
 ### 🚀 Quick Start
 
 ```bash
+<<<<<<< HEAD
 git clone https://github.com/zc921/retro-game-native-revive-agent.git
 cd retro-game-native-revive-agent
+=======
+git clone https://github.com/your-username/etro-game-native-revive-agent.git
+cd etro-game-native-revive-agent
+>>>>>>> e9d45b94fa73ff4dd1047b7ebb4f5b73352465fb
 pip install -r requirements.txt
 python -m etro_agent "Contra" --platform NES
 ```
