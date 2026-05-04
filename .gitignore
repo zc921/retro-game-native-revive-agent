@@ -54,7 +54,6 @@ logs/
 *.gba
 *.gb
 *.gbc
-*.md
 *.gen
 *.bin
 *.iso
