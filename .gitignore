@@ -1,0 +1,105 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual Environment
+.env
+.venv
+env/
+venv/
+ENV/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.bak
+*.cache/
+
+# Build artifacts
+*.apk
+*.aab
+*.dex
+*.class
+
+# ROM and game resources (copyrighted content)
+*.rom
+*.nes
+*.sfc
+*.smc
+*.gba
+*.gb
+*.gbc
+*.md
+*.gen
+*.bin
+*.iso
+*.img
+*.cue
+
+# Large files
+*.zip
+*.tar.gz
+*.rar
+*.7z
+
+# Android build
+.gradle/
+local.properties
+*.jks
+*.keystore
+debug.keystore
+
+# Godot
+.godot/
+export.cfg
+export_presets.cfg
+
+# Unity
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+UserSettings/
+
+# Node
+node_modules/
+npm-debug.log*
+
+# Test outputs
+htmlcov/
+.coverage
+.pytest_cache/
+.mypy_cache/
+
+# Secrets and keys
+*.pem
+*.key
+secrets.yaml
+.env.local

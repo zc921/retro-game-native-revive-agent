@@ -1,0 +1,68 @@
+# ENRA 默认配置文件
+# EtroGame Native Revive Agent 配置
+
+# LLM服务配置
+llm:
+  provider: "openai"          # LLM提供商: openai, anthropic, local
+  model: "gpt-4"              # 模型名称
+  api_key: ""                 # API密钥 (通过环境变量 ENRA_LLM_API_KEY 设置)
+  temperature: 0.7            # 生成温度
+  max_tokens: 4096            # 最大token数
+  timeout: 60                 # 超时时间(秒)
+
+# Android构建配置
+android:
+  min_sdk: 29                 # 最低SDK版本 (Android 10)
+  target_sdk: 34              # 目标SDK版本 (Android 14)
+  compile_sdk: 34             # 编译SDK版本
+  abis:                       # 支持的CPU架构
+    - "arm64-v8a"             # 主流64位
+  gradle_version: "8.2"       # Gradle版本
+  kotlin_version: "1.9.21"    # Kotlin版本
+
+# Godot引擎配置
+godot:
+  version: "4.2"              # Godot版本
+  export_template: "Android"  # 导出模板
+  renderer: "gl_compatibility" # 渲染器: gl_compatibility, vulkan
+
+# Pipeline配置
+pipeline:
+  max_retries: 3              # 最大重试次数
+  timeout_per_stage: 3600     # 每阶段超时(秒)
+  checkpoint_enabled: true    # 启用断点续传
+
+# 合规配置
+compliance:
+  auto_confirm: false         # 自动确认合规协议
+  risk_threshold: "medium"    # 风险阈值: low, medium, high
+
+# 测试配置
+testing:
+  frame_sync_accuracy: 0.95   # 帧同步准确率目标
+  min_fps: 30                 # 最低帧率
+  max_memory_mb: 256          # 最大内存(MB)
+  compatibility_devices:      # 兼容性测试设备
+    - "Pixel 6"
+    - "Samsung Galaxy S23"
+    - "Xiaomi 13"
+
+# 输出配置
+output:
+  dir: "./output"             # 输出目录
+  keep_source: true           # 保留源代码
+  generate_docs: true         # 生成文档
+  compress_assets: true       # 压缩资产
+
+# 日志配置
+logging:
+  level: "INFO"               # 日志级别: DEBUG, INFO, WARNING, ERROR
+  file: "./logs/enra.log"     # 日志文件
+  max_size_mb: 10             # 单个日志文件最大大小
+  backup_count: 5             # 日志备份数量
+
+# 二次开发配置
+secondary_dev:
+  hot_update_enabled: true    # 启用热更新
+  plugin_auto_load: true      # 自动加载插件
+  config_hot_reload: true     # 配置热重载
